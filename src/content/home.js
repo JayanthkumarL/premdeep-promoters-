@@ -132,14 +132,38 @@ export const homeContent = {
   },
 
   office: {
-    eyebrow: 'OUR OFFICE',
-    heading: 'Visit our office',
-    caption: 'Premdeep Promoters studio entrance, Bengaluru.',
-    image: {
-      src: '/images/whatsapp-image-2026-12-09-at-5-37-27-pm-5b5d79.jpg',
-      alt: 'Premdeep Promoters studio entrance, Bengaluru.',
-      width: 960,
-      height: 1280,
-    },
+    eyebrow: 'OUR OFFICE · BENGALURU',
+    heading: 'A place to begin a conversation.',
+    description:
+      'Visit Premdeep Promoters to explore our developments, talk through your plans, and get clear guidance on what comes next.',
+    gallery: [
+      {
+        src: '/images/office/premdeep-office-entrance.jpg',
+        alt: 'The entrance to the Premdeep Promoters office.',
+        width: 1280,
+        height: 960,
+        caption: 'A welcoming entrance',
+        gridClass: 'col-span-2 lg:col-span-7 lg:row-span-2',
+        frameClass: 'h-[320px] sm:h-[420px] lg:h-[500px]',
+      },
+      {
+        src: '/images/office/premdeep-office-sign.jpg',
+        alt: 'Premdeep Promoters sign beside the office entrance.',
+        width: 1280,
+        height: 960,
+        caption: 'The Premdeep identity',
+        gridClass: 'col-span-1 lg:col-span-5',
+        frameClass: 'h-[170px] sm:h-[240px] lg:h-[226px]',
+      },
+      {
+        src: '/images/whatsapp-image-2026-12-09-at-5-37-27-pm-5b5d79.jpg',
+        alt: 'A closer view of the Premdeep Promoters office entrance.',
+        width: 960,
+        height: 1280,
+        caption: 'A closer look',
+        gridClass: 'col-span-1 lg:col-span-5',
+        frameClass: 'h-[170px] sm:h-[240px] lg:h-[226px]',
+      },
+    ],
   },
 }

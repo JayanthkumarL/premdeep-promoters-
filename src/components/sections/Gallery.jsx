@@ -200,6 +200,54 @@ export function Gallery({ mode, items, pullQuote, onOpenLightbox }) {
                 />
               ))}
             </div>
+
+            {items.length > 6 && (
+              <div className="space-y-6 lg:space-y-8">
+                <div className="border-t border-outline-variant pt-5">
+                  <Eyebrow>THE GROUNDS</Eyebrow>
+                </div>
+
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                  {items[6] && (
+                    <div className="lg:col-span-8">
+                      <GalleryFigure
+                        item={items[6]}
+                        index={6}
+                        aspectClass="aspect-[3/2]"
+                        sizes="(min-width: 1024px) 66vw, 100vw"
+                        onOpenLightbox={onOpenLightbox}
+                      />
+                    </div>
+                  )}
+                  {items[7] && (
+                    <div className="lg:col-span-4">
+                      <GalleryFigure
+                        item={items[7]}
+                        index={7}
+                        aspectClass="aspect-[3/4]"
+                        sizes="(min-width: 1024px) 33vw, 100vw"
+                        onOpenLightbox={onOpenLightbox}
+                      />
+                    </div>
+                  )}
+                </div>
+
+                {items.length > 8 && (
+                  <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 lg:gap-6">
+                    {items.slice(8).map((item, idx) => (
+                      <GalleryFigure
+                        key={item.id}
+                        item={item}
+                        index={idx + 8}
+                        aspectClass="aspect-[3/4]"
+                        sizes="(min-width: 1024px) 25vw, 50vw"
+                        onOpenLightbox={onOpenLightbox}
+                      />
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
           </div>
         )}
 

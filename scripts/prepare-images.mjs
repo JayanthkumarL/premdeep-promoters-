@@ -36,6 +36,12 @@ const whatsappAssets = [
   ['Farm House/WhatsApp Image 2026-12-09 at 1.36.24 PM.jpeg', 'whatsapp-image-2026-12-09-at-1-36-24-pm-d63b4c.jpg'],
   ['Farm House/WhatsApp Image 2026-12-09 at 1.36.26 PM.jpeg', 'whatsapp-image-2026-12-09-at-1-36-26-pm-e48b3a.jpg'],
   ['Prashanthinikethana layout/WhatsApp Image 2026-12-09 at 2.49.49 PM (1).jpeg', 'whatsapp-image-2026-12-09-at-2-49-49-pm-2666c4.jpg'],
+  ['Farm House/WhatsApp Image 2026-12-09 at 1.36.38 PM.jpeg', 'whatsapp-image-2026-12-09-at-1-36-38-pm.jpg'],
+  ['Farm House/WhatsApp Image 2026-12-16 at 8.33.44 PM.jpeg', 'whatsapp-image-2026-12-16-at-8-33-44-pm.jpg'],
+  ['Farm House/WhatsApp Image 2026-12-16 at 8.34.21 PM.jpeg', 'whatsapp-image-2026-12-16-at-8-34-21-pm.jpg'],
+  ['Farm House/WhatsApp Image 2026-12-16 at 8.34.35 PM.jpeg', 'whatsapp-image-2026-12-16-at-8-34-35-pm.jpg'],
+  ['Farm House/WhatsApp Image 2026-12-16 at 8.34.54 PM.jpeg', 'whatsapp-image-2026-12-16-at-8-34-54-pm.jpg'],
+  ['Farm House/WhatsApp Image 2026-12-16 at 8.34.56 PM.jpeg', 'whatsapp-image-2026-12-16-at-8-34-56-pm.jpg'],
 ]
 
 const narsapuraAssets = [

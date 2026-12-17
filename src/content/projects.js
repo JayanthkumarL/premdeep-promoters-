@@ -103,6 +103,72 @@ export const projectsContent = {
         },
         caption: 'Courtyard approach and planted garden edge.',
       },
+      {
+        id: 'fh-07',
+        number: '07',
+        image: {
+          src: '/images/whatsapp-image-2026-12-09-at-1-36-38-pm.jpg',
+          alt: 'Mature orchard trees set around a sunny garden clearing.',
+          width: 1280,
+          height: 960,
+        },
+        caption: 'Mature orchard framed by open garden clearings.',
+      },
+      {
+        id: 'fh-08',
+        number: '08',
+        image: {
+          src: '/images/whatsapp-image-2026-12-16-at-8-33-44-pm.jpg',
+          alt: 'Farm house entry court with a tiled drive, lawn, and palm trees.',
+          width: 960,
+          height: 1280,
+        },
+        caption: 'Arrival court bordered by palms and garden.',
+      },
+      {
+        id: 'fh-09',
+        number: '09',
+        image: {
+          src: '/images/whatsapp-image-2026-12-16-at-8-34-21-pm.jpg',
+          alt: 'Landscaped lawn and planted garden path beneath a bright sky.',
+          width: 960,
+          height: 1280,
+        },
+        caption: 'Lawn meeting the tree-lined garden walk.',
+      },
+      {
+        id: 'fh-10',
+        number: '10',
+        image: {
+          src: '/images/whatsapp-image-2026-12-16-at-8-34-35-pm.jpg',
+          alt: 'Palm trees line the terracotta-paved farm house approach.',
+          width: 960,
+          height: 1280,
+        },
+        caption: 'Palm-lined forecourt and terracotta paving.',
+      },
+      {
+        id: 'fh-11',
+        number: '11',
+        image: {
+          src: '/images/whatsapp-image-2026-12-16-at-8-34-54-pm.jpg',
+          alt: 'Shaded orchard rows beside a red-earth garden path.',
+          width: 960,
+          height: 1280,
+        },
+        caption: 'Shaded orchard rows and garden path.',
+      },
+      {
+        id: 'fh-12',
+        number: '12',
+        image: {
+          src: '/images/whatsapp-image-2026-12-16-at-8-34-56-pm.jpg',
+          alt: 'Palm avenue crossing the open green lawn.',
+          width: 960,
+          height: 1280,
+        },
+        caption: 'Palm avenue across the open lawn.',
+      },
     ],
     nextProject: {
       title: 'Sai Arcade',

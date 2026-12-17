@@ -30,7 +30,88 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 3. Featured Projects */}
+      {/* 3. Our Office */}
+      <section
+        aria-labelledby="office-heading"
+        className="bg-surface-container-low py-[88px] lg:py-[120px] px-5 lg:px-[60px]"
+      >
+        <div className="max-w-container mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end">
+            <div className="lg:col-span-5">
+              <Eyebrow className="mb-3">{homeContent.office.eyebrow}</Eyebrow>
+              <h2 id="office-heading" className="text-headline-lg text-on-surface">
+                {homeContent.office.heading}
+              </h2>
+            </div>
+            <p className="lg:col-span-6 lg:col-start-7 text-body-lg text-on-surface-variant max-w-2xl">
+              {homeContent.office.description}
+            </p>
+          </div>
+
+          <div className="mt-10 lg:mt-12 grid grid-cols-2 lg:grid-cols-12 gap-x-3 gap-y-5 lg:gap-x-5 lg:gap-y-6">
+            {homeContent.office.gallery.map((image) => (
+              <figure key={image.src} className={image.gridClass}>
+                <div className={`group overflow-hidden bg-surface-container ${image.frameClass}`}>
+                  <ResponsiveImage
+                    src={image.src}
+                    alt={image.alt}
+                    width={image.width}
+                    height={image.height}
+                    sizes="(min-width: 1024px) 60vw, 100vw"
+                    className="editorial-image-hover h-full w-full object-cover"
+                  />
+                </div>
+                <figcaption className="mt-2 text-body-sm text-on-surface-variant">
+                  {image.caption}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+
+          <div className="mt-10 border-t border-outline-variant pt-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div className="lg:col-span-4">
+              <p className="text-label-eyebrow text-bronze-deep mb-2">ADDRESS</p>
+              <p className="text-body-md text-on-surface">{siteConfig.address}</p>
+            </div>
+            <div className="lg:col-span-3">
+              <p className="text-label-eyebrow text-bronze-deep mb-2">HOURS</p>
+              <p className="text-body-md text-on-surface">{siteConfig.hours}</p>
+            </div>
+            <div className="lg:col-span-5 border border-outline-variant bg-surface p-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-5">
+              <div className="space-y-2">
+                <p className="text-label-eyebrow text-bronze-deep">LOCATION MAP</p>
+                <p className="text-body-md text-on-surface-variant">
+                  {siteConfig.mapEmbedLabel}
+                </p>
+              </div>
+              {directionsHref ? (
+                <a
+                  href={directionsHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 min-h-[44px] text-label-lg text-on-surface group shrink-0"
+                >
+                  <span className="editorial-underline">Directions</span>
+                  <ArrowForwardIcon className="w-4 h-4 editorial-arrow" />
+                </a>
+              ) : (
+                <a
+                  role="link"
+                  aria-disabled="true"
+                  tabIndex={0}
+                  onClick={(e) => e.preventDefault()}
+                  className="inline-flex items-center gap-2 min-h-[44px] text-label-lg text-on-surface-variant cursor-default shrink-0"
+                >
+                  <span>Directions</span>
+                  <ArrowForwardIcon className="w-4 h-4" />
+                </a>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 4. Featured Projects */}
       <section
         id="featured-projects"
         aria-labelledby="featured-projects-heading"
@@ -60,7 +141,7 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 4. Full-Bleed Image Break */}
+      {/* 5. Full-Bleed Image Break */}
       <section className="relative min-h-[540px] flex items-center px-5 lg:px-[60px] py-20 overflow-hidden bg-surface-dark text-on-surface-dark">
         <div className="absolute inset-0">
           <ResponsiveImage
@@ -84,90 +165,12 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 5. Principles */}
+      {/* 6. Principles */}
       <PrinciplesRow
         eyebrow={homeContent.principles.eyebrow}
         heading={homeContent.principles.heading}
         items={homeContent.principles.items}
       />
-
-      {/* 6. Visit Our Office */}
-      <section
-        aria-labelledby="office-heading"
-        className="bg-surface-container-low py-[88px] lg:py-[160px] px-5 lg:px-[60px]"
-      >
-        <div className="max-w-container mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          <div className="lg:col-span-6">
-            <div className="aspect-[4/5] bg-surface-container overflow-hidden">
-              <ResponsiveImage
-                src={homeContent.office.image.src}
-                alt={homeContent.office.image.alt}
-                width={homeContent.office.image.width}
-                height={homeContent.office.image.height}
-                sizes="(min-width: 1024px) 50vw, 100vw"
-                className="w-full h-full object-cover"
-              />
-            </div>
-            <p className="text-body-md text-on-surface-variant mt-3">
-              {homeContent.office.caption}
-            </p>
-          </div>
-
-          <div className="lg:col-span-6 space-y-8">
-            <div>
-              <Eyebrow className="mb-3">{homeContent.office.eyebrow}</Eyebrow>
-              <h2 id="office-heading" className="text-headline-lg text-on-surface">
-                {homeContent.office.heading}
-              </h2>
-            </div>
-
-            <div className="border-t border-outline-variant pt-6 grid grid-cols-1 lg:grid-cols-2 gap-6">
-              <div>
-                <p className="text-label-eyebrow text-bronze-deep mb-2">ADDRESS</p>
-                <p className="text-body-md text-on-surface">{siteConfig.address}</p>
-              </div>
-              <div>
-                <p className="text-label-eyebrow text-bronze-deep mb-2">HOURS</p>
-                <p className="text-body-md text-on-surface">{siteConfig.hours}</p>
-              </div>
-            </div>
-
-            <div className="border border-outline-variant bg-surface p-8 min-h-[200px] flex flex-col justify-between">
-              <div className="space-y-2">
-                <p className="text-label-eyebrow text-bronze-deep">LOCATION MAP</p>
-                <p className="text-body-md text-on-surface-variant">
-                  {siteConfig.mapEmbedLabel}
-                </p>
-              </div>
-
-              <div className="pt-6">
-                {directionsHref ? (
-                  <a
-                    href={directionsHref}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 min-h-[44px] text-label-lg text-on-surface group"
-                  >
-                    <span className="editorial-underline">Directions</span>
-                    <ArrowForwardIcon className="w-4 h-4 editorial-arrow" />
-                  </a>
-                ) : (
-                  <a
-                    role="link"
-                    aria-disabled="true"
-                    tabIndex={0}
-                    onClick={(e) => e.preventDefault()}
-                    className="inline-flex items-center gap-2 min-h-[44px] text-label-lg text-on-surface-variant cursor-default"
-                  >
-                    <span>Directions</span>
-                    <ArrowForwardIcon className="w-4 h-4" />
-                  </a>
-                )}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
     </SiteLayout>
   )
 }
