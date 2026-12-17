@@ -2,7 +2,7 @@ export const siteConfig = {
   brandName: 'PREMDEEP PROMOTERS',
   brandTitle: 'Premdeep Promoters',
   tagline: 'Quiet residential estates, commercial addresses, and plotted layouts across Bengaluru.',
-  locationLabel: 'Bengaluru, India',
+  locationLabel: 'Devarabisanahalli, Bengaluru, India',
 
   // Client contact placeholders (replace before launch; verified by npm run check:launch)
   phoneDisplay: '[+91 XXXXX XXXXX]',
@@ -10,9 +10,9 @@ export const siteConfig = {
   whatsappNumber: '[+91 XXXXX XXXXX]',
   whatsappPrefill: 'Hello, I would like to book a site visit.',
   email: '[enquiries@premdeep.in]',
-  address: '[Office Address, Bengaluru]',
+  address: 'No:56 Sai Arcade 4th Floor, Marathalli Outer Ring Road, Opp Intel, Beside ibis hotel, Devarabisanahalli, Bengaluru - 560103',
   hours: '[Mon–Sat, 10:00 AM – 6:30 PM]',
-  mapEmbedLabel: '[Bengaluru Office Map Embed]',
+  mapEmbedLabel: 'Sai Arcade, Devarabisanahalli',
   directionsUrl: '',
   walkthroughVideoUrl: '',
 

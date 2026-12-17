@@ -192,7 +192,7 @@ export const projectsContent = {
     status: 'COMPLETED',
     metaTitle: 'Sai Arcade | Premdeep Promoters',
     metaDescription:
-      'Boutique commercial office and retail building along Marathahalli Outer Ring Road, Bengaluru.',
+      'Boutique commercial office and retail building at No:56 Sai Arcade 4th Floor, Marathalli Outer Ring Road, Opp Intel, Beside ibis hotel, Devarabisanahalli, Bengaluru - 560103.',
     breadcrumbs: [
       { label: 'HOME', to: '/' },
       { label: 'COMMERCIAL', to: '/commercial' },
@@ -200,22 +200,22 @@ export const projectsContent = {
     ],
     heroImage: {
       src: '/images/whatsapp-image-2026-12-09-at-1-43-41-pm-65fcdb.jpg',
-      alt: 'Upper glass and natural stone facade of Sai Arcade along Marathahalli Outer Ring Road.',
+      alt: 'Upper glass and natural stone facade of Sai Arcade at Devarabisanahalli, Bengaluru.',
       width: 1066,
       height: 1600,
     },
     facts: [
       { label: 'TYPE', value: 'Commercial Building' },
-      { label: 'LOCATION', value: 'Marathahalli ORR' },
+      { label: 'LOCATION', value: 'No:56 Sai Arcade 4th Floor, Marathalli Outer Ring Road, Opp Intel, Beside ibis hotel, Devarabisanahalli, Bengaluru - 560103' },
       { label: 'DEVELOPER', value: 'Premdeep Promoters' },
       { label: 'STATUS', value: 'Completed' },
     ],
-    lightboxLocation: 'MARATHAHALLI ORR',
+    lightboxLocation: 'NO:56 SAI ARCADE, MARATHALLI OUTER RING ROAD, DEVARABISANAHALLI, BENGALURU - 560103',
     // Concise editorial overview matching brief tone (marked for client review)
     overviewLead:
       'Boutique office and retail floors composed with granite, glazing, and clear street presence.',
     overviewBody:
-      'Positioned along Marathahalli Outer Ring Road, Sai Arcade pairs a shaded granite forecourt and sheltered canopy entrance with efficient floor plates, basement parking access, and durable stone-clad circulation.',
+      'Located at No:56 Sai Arcade 4th Floor, Marathalli Outer Ring Road, Opp Intel, Beside ibis hotel, Devarabisanahalli, Bengaluru - 560103, Sai Arcade pairs a shaded granite forecourt and sheltered canopy entrance with efficient floor plates, basement parking access, and durable stone-clad circulation.',
     galleryMode: 'three-col-3-4',
     gallery: [
       {
@@ -256,11 +256,11 @@ export const projectsContent = {
         number: '04',
         image: {
           src: '/images/whatsapp-image-2026-12-09-at-4-52-14-pm-f58318.jpg',
-          alt: 'Front plaza along Marathahalli Outer Ring Road.',
+          alt: 'Front plaza at Sai Arcade in Devarabisanahalli.',
           width: 1200,
           height: 1600,
         },
-        caption: 'Front plaza along Marathahalli Outer Ring Road.',
+        caption: 'Front plaza at Sai Arcade in Devarabisanahalli.',
       },
       {
         id: 'sa-05',
@@ -404,7 +404,7 @@ export const projectsContent = {
       to: '/projects/prashanthinikethana-layout',
       image: {
         src: '/images/whatsapp-image-2026-12-09-at-2-49-49-pm-e50439.jpg',
-        alt: 'Calm residential avenues with mature foliage and generous setbacks.',
+        alt: 'Calm residential avenues with mature foliage and generous setbacks in Hoodi.',
         width: 960,
         height: 1280,
       },
@@ -421,7 +421,7 @@ export const projectsContent = {
     status: 'ESTABLISHED',
     metaTitle: 'Prashanthinikethana Layout | Premdeep Promoters',
     metaDescription:
-      'Calm residential avenues with mature foliage and generous setbacks in Bengaluru.',
+      'Calm residential avenues with mature foliage and generous setbacks in Hoodi, Bengaluru.',
     breadcrumbs: [
       { label: 'HOME', to: '/' },
       { label: 'LAYOUTS', to: '/layouts' },
@@ -429,21 +429,21 @@ export const projectsContent = {
     ],
     heroImage: {
       src: '/images/whatsapp-image-2026-12-09-at-2-49-49-pm-e50439.jpg',
-      alt: 'Calm residential avenues with mature foliage and generous setbacks.',
+      alt: 'Calm residential avenues with mature foliage and generous setbacks in Hoodi.',
       width: 960,
       height: 1280,
     },
     facts: [
       { label: 'TYPE', value: 'Plotted Layout' },
-      { label: 'LOCATION', value: 'Bengaluru' },
+      { label: 'LOCATION', value: 'Hoodi, Bengaluru' },
       { label: 'SETTING', value: 'Tree-Lined Avenue' },
       { label: 'STATUS', value: 'Established' },
     ],
-    lightboxLocation: 'BENGALURU',
+    lightboxLocation: 'HOODI, BENGALURU',
     overviewLead:
-      'Calm residential avenues shaped by mature foliage, dappled light, and generous setbacks.',
+      'Calm residential avenues in Hoodi shaped by mature foliage, dappled light, and generous setbacks.',
     overviewBody:
-      'Prashanthinikethana Layout is an established residential neighbourhood where avenue planting and measured street proportions create a quiet daily rhythm. Built homes sit comfortably behind landscaped frontages along shaded internal roads.',
+      'Prashanthinikethana Layout is an established residential neighbourhood in Hoodi, Bengaluru, where avenue planting and measured street proportions create a quiet daily rhythm. Built homes sit comfortably behind landscaped frontages along shaded internal roads.',
     galleryMode: 'single-offset-quote',
     pullQuote: 'Streets that feel settled from the first morning walk.',
     gallery: [
@@ -452,11 +452,11 @@ export const projectsContent = {
         number: '01',
         image: {
           src: '/images/whatsapp-image-2026-12-09-at-2-49-49-pm-2666c4.jpg',
-          alt: 'Sunlit foliage and established residential facades along the main street.',
+          alt: 'Sunlit foliage and established residential facades along the main street in Hoodi.',
           width: 960,
           height: 1280,
         },
-        caption: 'Sunlit foliage and established residential facades along the main street.',
+        caption: 'Sunlit foliage and established residential facades along the main street in Hoodi.',
       },
     ],
     nextProject: {

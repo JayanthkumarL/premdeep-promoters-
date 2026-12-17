@@ -26,7 +26,7 @@ export const categoriesContent = {
     },
     facts: [
       { label: 'TYPE', value: 'Commercial Building' },
-      { label: 'LOCATION', value: 'Marathahalli ORR' },
+      { label: 'LOCATION', value: 'No:56 Sai Arcade 4th Floor, Marathalli Outer Ring Road, Opp Intel, Beside ibis hotel, Devarabisanahalli, Bengaluru - 560103' },
       { label: 'DEVELOPER', value: 'Premdeep Promoters' },
       { label: 'STATUS', value: 'Completed' },
     ],
@@ -116,13 +116,13 @@ export const categoriesContent = {
         },
       },
       {
-        eyebrow: '02 · BENGALURU',
+        eyebrow: '02 · HOODI, BENGALURU',
         title: 'Prashanthinikethana Layout',
-        summary: 'Calm residential avenues with mature foliage and generous setbacks.',
+        summary: 'Calm residential avenues in Hoodi with mature foliage and generous setbacks.',
         to: '/projects/prashanthinikethana-layout',
         image: {
           src: '/images/whatsapp-image-2026-12-09-at-2-49-49-pm-e50439.jpg',
-          alt: 'Calm residential avenues with mature foliage and generous setbacks.',
+          alt: 'Calm residential avenues with mature foliage and generous setbacks in Hoodi.',
           width: 960,
           height: 1280,
         },
