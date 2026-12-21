@@ -28,11 +28,10 @@ export const categoriesContent = {
       { label: 'TYPE', value: 'Commercial Building' },
       { label: 'LOCATION', value: 'No:56 Sai Arcade 4th Floor, Marathalli Outer Ring Road, Opp Intel, Beside ibis hotel, Devarabisanahalli, Bengaluru - 560103' },
       { label: 'DEVELOPER', value: 'Premdeep Promoters' },
-      { label: 'STATUS', value: 'Completed' },
     ],
     moreFromPremdeep: [
       { number: '01', label: 'Farm House Estates', to: '/farm-houses' },
-      { number: '03', label: 'Plotted Layouts', to: '/layouts' },
+      { number: '03', label: 'Layouts', to: '/layouts' },
     ],
   },
 
@@ -51,7 +50,7 @@ export const categoriesContent = {
     featuredProject: {
       eyebrow: '01 · FEATURED ESTATE',
       title: 'Farm House Development',
-      summary: 'Private weekend retreats framed by native gardens and open verandas.',
+      summary: '5-acre estate with private weekend retreats framed by native gardens and open verandas.',
       to: '/projects/farm-house-development',
       image: {
         src: '/images/whatsapp-image-2026-12-09-at-1-36-22-pm-4cd1ce.jpg',
@@ -63,8 +62,8 @@ export const categoriesContent = {
     facts: [
       { label: 'TYPE', value: 'Farm House Estate' },
       { label: 'LOCATION', value: 'Bengaluru' },
+      { label: 'AREA', value: '5 acres' },
       { label: 'DEVELOPER', value: 'Premdeep Promoters' },
-      { label: 'STATUS', value: 'Completed' },
     ],
     siteStudies: {
       eyebrow: 'SITE STUDIES',
@@ -86,7 +85,6 @@ export const categoriesContent = {
     },
     moreFromPremdeep: [
       { number: '02', label: 'Commercial Buildings', to: '/commercial' },
-      { number: '03', label: 'Plotted Layouts', to: '/layouts' },
     ],
   },
 
@@ -95,10 +93,10 @@ export const categoriesContent = {
     title: 'Layouts',
     // Concise editorial intro matching brief tone (marked for client review)
     intro:
-      'Well-drained plotted residential enclaves planned around avenue trees, wide streets, and quiet setbacks.',
+      'Well-drained residential layouts planned around avenue trees, wide streets, and quiet setbacks.',
     metaTitle: 'Layouts | Premdeep Promoters',
     metaDescription:
-      'Well-drained plotted residential enclaves planned around avenue trees, wide streets, and quiet setbacks.',
+      'Well-drained residential layouts planned around avenue trees, wide streets, and quiet setbacks.',
     backLabel: 'HOME',
     backTo: '/',
     breadcrumbs: [{ label: 'HOME', to: '/' }, { label: 'LAYOUTS' }],
@@ -106,7 +104,7 @@ export const categoriesContent = {
       {
         eyebrow: '01 · WHITEFIELD, BENGALURU',
         title: 'Sathya Sai Baba Layout',
-        summary: 'Established residential neighbourhood with tree-lined streets.',
+        summary: '5-acre established residential neighbourhood with tree-lined streets.',
         to: '/projects/sathya-sai-baba-layout',
         image: {
           src: '/images/whatsapp-image-2026-12-09-at-1-40-52-pm-a28761.jpg',
@@ -118,7 +116,7 @@ export const categoriesContent = {
       {
         eyebrow: '02 · HOODI, BENGALURU',
         title: 'Prashanthinikethana Layout',
-        summary: 'Calm residential avenues in Hoodi with mature foliage and generous setbacks.',
+        summary: '3-acre residential enclave in Hoodi with mature foliage and generous setbacks.',
         to: '/projects/prashanthinikethana-layout',
         image: {
           src: '/images/whatsapp-image-2026-12-09-at-2-49-49-pm-e50439.jpg',
@@ -128,9 +126,9 @@ export const categoriesContent = {
         },
       },
       {
-        eyebrow: '03 · NARSAPURA, KARNATAKA',
+        eyebrow: '03 · PREMDEEP ESTATES AND FICUS FLOORA, NARSAPURA',
         title: 'Narsapura Layout',
-        summary: 'Gated plotted enclave with paved avenues, fenced parks, and site infrastructure.',
+        summary: '17-acre gated layout with paved avenues, fenced parks, and site infrastructure.',
         to: '/projects/narsapura-layout',
         image: {
           src: '/images/narsapura_entrance.jpg',

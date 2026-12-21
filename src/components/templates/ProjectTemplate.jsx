@@ -53,10 +53,6 @@ export function ProjectTemplate({ data, LightboxComponent = null }) {
             <h1 className="text-headline-lg text-on-surface-dark max-w-3xl">
               {data.title}
             </h1>
-
-            <span className="inline-flex items-center self-start lg:self-end bg-scrim/60 border border-muted-bronze text-on-surface-dark text-label-eyebrow px-4 py-2 rounded-sm">
-              {data.status}
-            </span>
           </div>
         </div>
       </section>

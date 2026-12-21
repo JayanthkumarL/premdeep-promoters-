@@ -1,7 +1,7 @@
 export const siteConfig = {
   brandName: 'PREMDEEP PROMOTERS',
   brandTitle: 'Premdeep Promoters',
-  tagline: 'Quiet residential estates, commercial addresses, and plotted layouts across Bengaluru.',
+  tagline: 'Quiet residential estates, commercial addresses, and layouts across Bengaluru.',
   locationLabel: 'Devarabisanahalli, Bengaluru, India',
 
   // Client contact placeholders (replace before launch; verified by npm run check:launch)
@@ -13,7 +13,8 @@ export const siteConfig = {
   address: 'No:56 Sai Arcade 4th Floor, Marathalli Outer Ring Road, Opp Intel, Beside ibis hotel, Devarabisanahalli, Bengaluru - 560103',
   hours: '[Mon–Sat, 10:00 AM – 6:30 PM]',
   mapEmbedLabel: 'Sai Arcade, Devarabisanahalli',
-  directionsUrl: '',
+  mapEmbedUrl: 'https://www.google.com/maps?output=embed&q=12.9300277778%2C77.6841944444&z=14',
+  directionsUrl: 'https://www.google.com/maps?q=12.9300277778,77.6841944444&z=17',
   walkthroughVideoUrl: '',
 
   // Client metric placeholders
@@ -25,8 +26,10 @@ export const siteConfig = {
   ],
 
   projectAreas: {
-    sathyaSaiBaba: '[XX] acres',
-    narsapura: '[XX] acres',
+    farmHouse: '5 acres',
+    sathyaSaiBaba: '5 acres',
+    prashanthinikethana: '3 acres',
+    narsapura: '17 acres',
   },
 }
 

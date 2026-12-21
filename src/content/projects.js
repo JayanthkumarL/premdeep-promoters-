@@ -8,7 +8,6 @@ export const projectsContent = {
     categoryLabel: 'FARM HOUSES',
     backLabel: 'FARM HOUSES',
     backTo: '/farm-houses',
-    status: 'COMPLETED',
     metaTitle: 'Farm House Development | Premdeep Promoters',
     metaDescription:
       'Private weekend retreats framed by native gardens, natural stone, and open verandas in Bengaluru.',
@@ -26,8 +25,8 @@ export const projectsContent = {
     facts: [
       { label: 'TYPE', value: 'Farm House Estate' },
       { label: 'LOCATION', value: 'Bengaluru' },
+      { label: 'AREA', value: siteConfig.projectAreas.farmHouse },
       { label: 'DEVELOPER', value: 'Premdeep Promoters' },
-      { label: 'STATUS', value: 'Completed' },
     ],
     lightboxLocation: 'BENGALURU',
     // Concise editorial overview matching brief tone (marked for client review)
@@ -189,7 +188,6 @@ export const projectsContent = {
     categoryLabel: 'COMMERCIAL',
     backLabel: 'COMMERCIAL',
     backTo: '/commercial',
-    status: 'COMPLETED',
     metaTitle: 'Sai Arcade | Premdeep Promoters',
     metaDescription:
       'Boutique commercial office and retail building at No:56 Sai Arcade 4th Floor, Marathalli Outer Ring Road, Opp Intel, Beside ibis hotel, Devarabisanahalli, Bengaluru - 560103.',
@@ -208,7 +206,6 @@ export const projectsContent = {
       { label: 'TYPE', value: 'Commercial Building' },
       { label: 'LOCATION', value: 'No:56 Sai Arcade 4th Floor, Marathalli Outer Ring Road, Opp Intel, Beside ibis hotel, Devarabisanahalli, Bengaluru - 560103' },
       { label: 'DEVELOPER', value: 'Premdeep Promoters' },
-      { label: 'STATUS', value: 'Completed' },
     ],
     lightboxLocation: 'NO:56 SAI ARCADE, MARATHALLI OUTER RING ROAD, DEVARABISANAHALLI, BENGALURU - 560103',
     // Concise editorial overview matching brief tone (marked for client review)
@@ -304,7 +301,6 @@ export const projectsContent = {
     categoryLabel: 'LAYOUTS',
     backLabel: 'LAYOUTS',
     backTo: '/layouts',
-    status: 'ONGOING',
     metaTitle: 'Sathya Sai Baba Layout | Premdeep Promoters',
     metaDescription:
       'Established residential neighbourhood with tree-lined streets in Whitefield, Bengaluru.',
@@ -320,10 +316,9 @@ export const projectsContent = {
       height: 1280,
     },
     facts: [
-      { label: 'TYPE', value: 'Plotted Layout' },
+      { label: 'TYPE', value: 'Layout' },
       { label: 'LOCATION', value: 'Whitefield, Bengaluru' },
       { label: 'AREA', value: siteConfig.projectAreas.sathyaSaiBaba },
-      { label: 'STATUS', value: 'Ongoing' },
     ],
     lightboxLocation: 'WHITEFIELD, BENGALURU',
     overviewLead:
@@ -418,7 +413,6 @@ export const projectsContent = {
     categoryLabel: 'LAYOUTS',
     backLabel: 'LAYOUTS',
     backTo: '/layouts',
-    status: 'ESTABLISHED',
     metaTitle: 'Prashanthinikethana Layout | Premdeep Promoters',
     metaDescription:
       'Calm residential avenues with mature foliage and generous setbacks in Hoodi, Bengaluru.',
@@ -434,10 +428,10 @@ export const projectsContent = {
       height: 1280,
     },
     facts: [
-      { label: 'TYPE', value: 'Plotted Layout' },
+      { label: 'TYPE', value: 'Layout' },
       { label: 'LOCATION', value: 'Hoodi, Bengaluru' },
+      { label: 'AREA', value: siteConfig.projectAreas.prashanthinikethana },
       { label: 'SETTING', value: 'Tree-Lined Avenue' },
-      { label: 'STATUS', value: 'Established' },
     ],
     lightboxLocation: 'HOODI, BENGALURU',
     overviewLead:
@@ -478,10 +472,9 @@ export const projectsContent = {
     categoryLabel: 'LAYOUTS',
     backLabel: 'LAYOUTS',
     backTo: '/layouts',
-    status: 'COMPLETED',
     metaTitle: 'Narsapura Layout | Premdeep Promoters',
     metaDescription:
-      'Gated plotted enclave with paved avenues, fenced parks, and site infrastructure in Narsapura, Karnataka.',
+      'Gated layout with paved avenues, fenced parks, and site infrastructure at Premdeep Estates and Ficus Floora, Narsapura.',
     breadcrumbs: [
       { label: 'HOME', to: '/' },
       { label: 'LAYOUTS', to: '/layouts' },
@@ -496,14 +489,13 @@ export const projectsContent = {
       height: 1282,
     },
     facts: [
-      { label: 'TYPE', value: 'Plotted Layout' },
-      { label: 'LOCATION', value: 'Narsapura, Karnataka' },
+      { label: 'TYPE', value: 'Layout' },
+      { label: 'LOCATION', value: 'Premdeep Estates and Ficus Floora, Narsapura' },
       { label: 'AREA', value: siteConfig.projectAreas.narsapura },
-      { label: 'STATUS', value: 'Completed' },
     ],
-    lightboxLocation: 'NARSAPURA, KARNATAKA',
+    lightboxLocation: 'PREMDEEP ESTATES AND FICUS FLOORA, NARSAPURA',
     overviewLead:
-      'A completed plotted enclave in Narsapura planned with paved avenues, fenced park greens, and dedicated utilities.',
+      'A gated layout at Premdeep Estates and Ficus Floora, Narsapura, planned with paved avenues, fenced park greens, and dedicated utilities.',
     overviewBody:
       'Designed as a self-contained residential layout, Narsapura Layout integrates a gated entrance, compound perimeter, underground electrical chambers, street lighting, landscaped park reserves, and a dedicated overhead water tank.',
     galleryMode: 'narsapura-2-1-2',
@@ -541,11 +533,11 @@ export const projectsContent = {
           src: '/images/narsapura_aerial.jpg',
           srcSet:
             '/images/narsapura_aerial-800w.jpg 800w, /images/narsapura_aerial-1280w.jpg 1280w, /images/narsapura_aerial.jpg 1920w',
-          alt: 'Elevated view of the plotted enclave, perimeter wall, and fenced park.',
+          alt: 'Elevated view of the layout, perimeter wall, and fenced park.',
           width: 1920,
           height: 1282,
         },
-        caption: 'Elevated view of the plotted enclave, perimeter wall, and fenced park.',
+        caption: 'Elevated view of the layout, perimeter wall, and fenced park.',
       },
       {
         id: 'nr-04',

@@ -37,7 +37,7 @@ export const homeContent = {
   },
 
   statement:
-    'Premdeep Promoters is a Bengaluru practice shaping private farm house estates, boutique commercial buildings, and well-drained plotted layouts with restraint and permanence.',
+    'Premdeep Promoters is a Bengaluru practice shaping private farm house estates, boutique commercial buildings, and well-drained layouts with restraint and permanence.',
 
   featuredSection: {
     eyebrow: 'SELECTED WORK',
@@ -64,7 +64,7 @@ export const homeContent = {
         number: '01',
         category: 'FARM HOUSES',
         title: 'Farm House Development',
-        descriptor: 'Private weekend retreats framed by native gardens and open verandas.',
+        descriptor: 'A 5-acre estate with private weekend retreats framed by native gardens and open verandas.',
         to: '/projects/farm-house-development',
         colSpanClass: 'col-span-1 lg:col-span-7',
         sizes: '(min-width: 1024px) 58vw, 50vw',
@@ -79,7 +79,7 @@ export const homeContent = {
         number: '03',
         category: 'LAYOUTS',
         title: 'Layouts',
-        descriptor: 'Plotted residential layouts planned for access, drainage, and established greenery.',
+        descriptor: 'Residential layouts planned for access, drainage, and established greenery.',
         to: '/layouts',
         colSpanClass: 'col-span-2 lg:col-span-12',
         sizes: '(min-width: 1024px) 100vw, 100vw',

@@ -69,43 +69,48 @@ export function HomePage() {
           </div>
 
           <div className="mt-10 border-t border-outline-variant pt-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
-            <div className="lg:col-span-4">
-              <p className="text-label-eyebrow text-bronze-deep mb-2">ADDRESS</p>
-              <p className="text-body-md text-on-surface">{siteConfig.address}</p>
-            </div>
-            <div className="lg:col-span-3">
-              <p className="text-label-eyebrow text-bronze-deep mb-2">HOURS</p>
-              <p className="text-body-md text-on-surface">{siteConfig.hours}</p>
-            </div>
-            <div className="lg:col-span-5 border border-outline-variant bg-surface p-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-5">
-              <div className="space-y-2">
-                <p className="text-label-eyebrow text-bronze-deep">LOCATION MAP</p>
-                <p className="text-body-md text-on-surface-variant">
-                  {siteConfig.mapEmbedLabel}
-                </p>
+            <div className="lg:col-span-5 space-y-8">
+              <div>
+                <p className="text-label-eyebrow text-bronze-deep mb-2">ADDRESS</p>
+                <p className="text-body-md text-on-surface">{siteConfig.address}</p>
               </div>
-              {directionsHref ? (
-                <a
-                  href={directionsHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 min-h-[44px] text-label-lg text-on-surface group shrink-0"
-                >
-                  <span className="editorial-underline">Directions</span>
-                  <ArrowForwardIcon className="w-4 h-4 editorial-arrow" />
-                </a>
-              ) : (
-                <a
-                  role="link"
-                  aria-disabled="true"
-                  tabIndex={0}
-                  onClick={(e) => e.preventDefault()}
-                  className="inline-flex items-center gap-2 min-h-[44px] text-label-lg text-on-surface-variant cursor-default shrink-0"
-                >
-                  <span>Directions</span>
-                  <ArrowForwardIcon className="w-4 h-4" />
-                </a>
-              )}
+              <div>
+                <p className="text-label-eyebrow text-bronze-deep mb-2">HOURS</p>
+                <p className="text-body-md text-on-surface">{siteConfig.hours}</p>
+              </div>
+            </div>
+            <div className="lg:col-span-7 border border-outline-variant bg-surface">
+              <div className="p-4 lg:p-5 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
+                <div className="space-y-2">
+                  <p className="text-label-eyebrow text-bronze-deep">LOCATION MAP</p>
+                  <p className="text-body-md text-on-surface-variant">
+                    {siteConfig.mapEmbedLabel}
+                  </p>
+                </div>
+                {directionsHref ? (
+                  <a
+                    href={directionsHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 min-h-[44px] text-label-lg text-on-surface group shrink-0"
+                  >
+                    <span className="editorial-underline">Directions</span>
+                    <ArrowForwardIcon className="w-4 h-4 editorial-arrow" />
+                  </a>
+                ) : (
+                  <span className="inline-flex items-center gap-2 min-h-[44px] text-label-lg text-on-surface-variant">
+                    Directions unavailable
+                  </span>
+                )}
+              </div>
+              <iframe
+                title={`Map showing ${siteConfig.mapEmbedLabel}`}
+                src={siteConfig.mapEmbedUrl}
+                className="block w-full h-[280px] lg:h-[360px] border-t border-outline-variant"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
             </div>
           </div>
         </div>
