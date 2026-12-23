@@ -18,10 +18,6 @@ export function ClosingCtaBand() {
         <h2 id="closing-cta-heading" className="text-headline-lg text-on-surface-dark max-w-3xl">
           Walk the land. See what we build.
         </h2>
-        <p className="text-body-lg text-on-surface-dark-muted mt-6 max-w-2xl">
-          Speak directly with our Bengaluru team to arrange a quiet, unhurried site visit.
-        </p>
-
         <div className="flex flex-col lg:flex-row items-stretch lg:items-center gap-4 mt-10">
           <Button
             variant="primary"
