@@ -10,7 +10,7 @@ export const homeContent = {
     subtitle:
       'Quiet architecture, natural stone, and measured planning for how Bengaluru lives and works.',
     primaryCta: 'View Our Projects',
-    secondaryCta: 'Book a Site Visit',
+    secondaryCta: 'Chat on WhatsApp',
     scrollCue: 'SCROLL TO EXPLORE',
     slides: [
       {
@@ -37,10 +37,13 @@ export const homeContent = {
   },
 
   statement:
-    'Premdeep Promoters is a Bengaluru practice shaping private farm house estates, boutique commercial buildings, and well-drained layouts with restraint and permanence.',
+    'Premdeep Promoters is a Bangalore-based construction company offering turnkey services across a range of market segments. For us, excellence is just the starting point, and passion for work is more than a phrase: it is the way we approach every day. From pre-construction planning through to post-construction support, our hands-on approach and years of turnkey experience show in every phase of a project. By embracing innovation and new technologies, we have earned recognition for the positive impact we make for our clients, and we remain committed to exceptional quality, impeccable workmanship, open and honest dealings, and consistent, timely delivery.',
 
   featuredSection: {
     eyebrow: 'SELECTED WORK',
+    heading: 'Spaces built to last',
+    intro:
+      'Commercial buildings, farm houses, and residential layouts developed by Premdeep Promoters.',
     viewAllLabel: 'View all projects',
     viewAllTo: '/layouts',
     cards: [
@@ -50,8 +53,8 @@ export const homeContent = {
         title: 'Sai Arcade',
         descriptor: 'Boutique office and retail floors with clear street presence.',
         to: '/projects/sai-arcade',
-        colSpanClass: 'col-span-1 lg:col-span-5',
-        sizes: '(min-width: 1024px) 42vw, 50vw',
+        colSpanClass: 'col-span-1 lg:col-span-6',
+        sizes: '(min-width: 1024px) 50vw, 50vw',
         image: {
           src: '/images/whatsapp-image-2026-12-09-at-1-43-41-pm-65fcdb.jpg',
           alt: 'Boutique office and retail floors with clear street presence.',
@@ -66,8 +69,8 @@ export const homeContent = {
         title: 'Farm House Development',
         descriptor: 'A 5-acre estate with private weekend retreats framed by native gardens and open verandas.',
         to: '/projects/farm-house-development',
-        colSpanClass: 'col-span-1 lg:col-span-7',
-        sizes: '(min-width: 1024px) 58vw, 50vw',
+        colSpanClass: 'col-span-1 lg:col-span-6',
+        sizes: '(min-width: 1024px) 50vw, 50vw',
         image: {
           src: '/images/whatsapp-image-2026-12-09-at-1-36-28-pm-7915a0.jpg',
           alt: 'Private weekend retreats framed by native gardens and open verandas.',
@@ -81,8 +84,8 @@ export const homeContent = {
         title: 'Layouts',
         descriptor: 'Residential layouts planned for access, drainage, and established greenery.',
         to: '/layouts',
-        colSpanClass: 'col-span-2 lg:col-span-12',
-        sizes: '(min-width: 1024px) 100vw, 100vw',
+        colSpanClass: 'col-span-1 lg:col-span-6',
+        sizes: '(min-width: 1024px) 50vw, 50vw',
         image: {
           src: '/images/narsapura_entrance.jpg',
           srcSet:
@@ -90,6 +93,37 @@ export const homeContent = {
           alt: 'Main gated entrance and avenue approach at Narsapura Layout.',
           width: 1920,
           height: 1282,
+        },
+      },
+      {
+        number: '04',
+        category: 'COMMERCIAL',
+        title: 'Srinivas Reddy T Complex',
+        descriptor: 'A mixed-use commercial address with active street frontage on Basavannanagar Road, Hoodi.',
+        to: '/projects/srinivas-reddy-complex',
+        colSpanClass: 'col-span-1 lg:col-span-6',
+        sizes: '(min-width: 1024px) 50vw, 50vw',
+        image: {
+          src: '/images/srinivas-reddy-complex-street.jpeg',
+          alt: 'Srinivas Reddy T Complex commercial frontage on Basavannanagar Road, Hoodi.',
+          width: 960,
+          height: 1280,
+          imgClassName: 'object-[50%_45%]',
+        },
+      },
+      {
+        number: '05',
+        category: 'FUTURE DEVELOPMENT',
+        title: 'Future Development',
+        descriptor: 'Current site views and development progress in Hoodi, Bengaluru.',
+        to: '/future-development',
+        colSpanClass: 'col-span-2 lg:col-span-12',
+        sizes: '(min-width: 1024px) 100vw, 100vw',
+        image: {
+          src: '/images/srinivas-reddy-complex-fd-1.jpeg',
+          alt: 'Elevated view of the residential and commercial frontage in Hoodi.',
+          width: 1280,
+          height: 960,
         },
       },
     ],
@@ -106,27 +140,29 @@ export const homeContent = {
     },
   },
 
-  principles: {
-    eyebrow: 'OUR PRINCIPLES',
+  howWeWork: {
+    eyebrow: 'OUR PROCESS',
     heading: 'HOW WE WORK',
-    items: [
+    steps: [
       {
         number: '01',
-        iconKey: 'document',
-        title: 'Clear documentation',
-        body: 'Transparent land titles, statutory approvals, and straightforward paperwork shared openly from your first visit.',
+        title: 'Meet and Consult',
+        body: 'An important first step: we listen to your needs and project vision during the concept stage.',
       },
       {
         number: '02',
-        iconKey: 'planning',
-        title: 'Thoughtful planning',
-        body: 'Generous road widths, underground utilities, and natural site contours respected on every parcel.',
+        title: 'Planning and Design',
+        body: 'Together, we turn your vision into a coordinated plan and design that guides the project.',
       },
       {
         number: '03',
-        iconKey: 'care',
-        title: 'Built with care',
-        body: 'Durable local stone, native avenue planting, and quiet detailing that ages gracefully over decades.',
+        title: 'Construction',
+        body: 'We develop the project and review its budget, identifying opportunities to improve value as work progresses.',
+      },
+      {
+        number: '04',
+        title: 'Project Handover',
+        body: 'Once fixtures and final finishes are complete, we close out the project and prepare it for handover.',
       },
     ],
   },

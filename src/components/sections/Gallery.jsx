@@ -70,6 +70,18 @@ export function Gallery({ mode, items, pullQuote, onOpenLightbox }) {
           </div>
         )}
 
+        {mode === 'single-centered' && items[0] && (
+          <div className="mx-auto max-w-4xl">
+            <GalleryFigure
+              item={items[0]}
+              index={0}
+              aspectClass="aspect-[3/2]"
+              sizes="(min-width: 1024px) 66vw, 100vw"
+              onOpenLightbox={onOpenLightbox}
+            />
+          </div>
+        )}
+
         {/* 2. Sathya Sai Baba Layout: Row 1 (3x 3:4), Row 2 (3+3+6 h-[480px]); Mobile: 01-04 2-col 3:4, 05 (3:4), 06 (4:3) */}
         {mode === 'sathya-sai-mixed' && (
           <>

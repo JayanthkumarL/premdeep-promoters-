@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { homeContent } from '../../content/home'
-import { prefersReducedMotion, scrollToElement } from '../../utils/scroll'
+import { getWhatsAppHref } from '../../config/site'
+import { prefersReducedMotion } from '../../utils/scroll'
 import { ArrowForwardIcon } from '../icons/Icons'
 import { Button } from '../ui/Button'
 import { Eyebrow } from '../ui/Eyebrow'
@@ -73,6 +74,7 @@ function HeroSlideImage({ slide, isFirst, isActive }) {
 }
 
 export function HeroSection() {
+  const whatsappHref = getWhatsAppHref(true)
   const wrapperRef = useRef(null)
   const dimLayerRef = useRef(null)
   const textLayerRef = useRef(null)
@@ -231,19 +233,20 @@ export function HeroSection() {
               <Button
                 variant="primary"
                 size="cta"
-                onClick={() => scrollToElement('featured-projects')}
+                to="/#featured-projects"
               >
                 {homeContent.hero.primaryCta}
               </Button>
 
-              <button
-                type="button"
-                onClick={() => scrollToElement('contact')}
+              <a
+                href={whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center lg:justify-start gap-2 min-h-[44px] text-label-lg text-on-surface-dark group"
               >
                 <span className="editorial-underline">{homeContent.hero.secondaryCta}</span>
                 <ArrowForwardIcon className="w-4 h-4 editorial-arrow" />
-              </button>
+              </a>
             </div>
           </div>
 

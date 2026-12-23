@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { ArrowForwardIcon } from '../components/icons/Icons'
 import { SiteLayout } from '../components/layout/SiteLayout'
 import { HeroSection } from '../components/sections/HeroSection'
-import { PrinciplesRow } from '../components/sections/PrinciplesRow'
+import { HowWeWork } from '../components/sections/HowWeWork'
 import { ProjectCard } from '../components/sections/ProjectCard'
 import { Eyebrow } from '../components/ui/Eyebrow'
 import { ResponsiveImage } from '../components/ui/ResponsiveImage'
@@ -24,7 +24,8 @@ export function HomePage() {
       <section className="bg-surface py-[88px] lg:py-[160px] px-5 lg:px-[60px]">
         <div className="max-w-container mx-auto">
           <div className="w-[48px] lg:w-[64px] h-px bg-muted-bronze mb-8" aria-hidden="true" />
-          <p className="text-display-lg text-on-surface max-w-4xl">
+          <Eyebrow className="mb-5">WELCOME</Eyebrow>
+          <p className="text-body-lg text-on-surface max-w-5xl text-justify leading-relaxed">
             {homeContent.statement}
           </p>
         </div>
@@ -124,9 +125,9 @@ export function HomePage() {
       >
         <div className="max-w-container mx-auto">
           <div className="border-b border-outline-variant pb-4 mb-8 flex items-baseline justify-between gap-4">
-            <h2 id="featured-projects-heading" className="text-label-eyebrow text-bronze-deep">
+            <Eyebrow>
               {homeContent.featuredSection.eyebrow}
-            </h2>
+            </Eyebrow>
             <Link
               to={homeContent.featuredSection.viewAllTo}
               className="inline-flex items-center gap-2 min-h-[44px] text-label-lg text-on-surface group"
@@ -136,6 +137,18 @@ export function HomePage() {
               </span>
               <ArrowForwardIcon className="w-4 h-4 editorial-arrow" />
             </Link>
+          </div>
+
+          <div className="mb-10 lg:mb-12 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-12 items-end">
+            <h2
+              id="featured-projects-heading"
+              className="lg:col-span-6 text-headline-lg text-on-surface"
+            >
+              {homeContent.featuredSection.heading}
+            </h2>
+            <p className="lg:col-span-5 lg:col-start-8 text-body-lg text-on-surface-variant max-w-2xl">
+              {homeContent.featuredSection.intro}
+            </p>
           </div>
 
           <div className="grid grid-cols-2 gap-x-3 gap-y-10 lg:grid-cols-12 lg:gap-x-6 lg:gap-y-12">
@@ -170,11 +183,11 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 6. Principles */}
-      <PrinciplesRow
-        eyebrow={homeContent.principles.eyebrow}
-        heading={homeContent.principles.heading}
-        items={homeContent.principles.items}
+      {/* 6. How We Work */}
+      <HowWeWork
+        eyebrow={homeContent.howWeWork.eyebrow}
+        heading={homeContent.howWeWork.heading}
+        steps={homeContent.howWeWork.steps}
       />
     </SiteLayout>
   )

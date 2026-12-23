@@ -11,6 +11,8 @@ const menuItems = [
   { label: 'Farm Houses', to: '/farm-houses' },
   { label: 'Commercial', to: '/commercial' },
   { label: 'Layouts', to: '/layouts' },
+  { label: 'Future Development', to: '/future-development' },
+  { label: 'Srinivas Reddy T Complex', to: '/srinivas-reddy-complex' },
 ]
 
 export function MobileMenu({ isOpen, onClose, returnFocusRef }) {
@@ -79,7 +81,7 @@ export function MobileMenu({ isOpen, onClose, returnFocusRef }) {
   if (!isOpen) return null
 
   const telHref = getTelHref()
-  const whatsappHref = getWhatsAppHref(false)
+  const whatsappHref = getWhatsAppHref(true)
 
   const handleContactClick = () => {
     onClose()

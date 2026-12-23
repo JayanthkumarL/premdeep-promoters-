@@ -10,6 +10,8 @@ const navLinks = [
   { label: 'Commercial', to: '/commercial' },
   { label: 'Farm Houses', to: '/farm-houses' },
   { label: 'Layouts', to: '/layouts' },
+  { label: 'Future Development', to: '/future-development' },
+  { label: 'Srinivas Reddy T Complex', to: '/srinivas-reddy-complex' },
 ]
 
 export function Header({

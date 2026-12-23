@@ -78,7 +78,7 @@ export function CategoryTemplate({ data }) {
       {/* Fact Bar */}
       {data.facts && <FactBar facts={data.facts} />}
 
-      {/* Site Studies (Farm Houses 2-col 3:2 grid) */}
+      {/* Site Studies */}
       {data.siteStudies && (
         <section className="bg-surface py-[88px] lg:py-[160px] px-5 lg:px-[60px]">
           <div className="max-w-container mx-auto">
@@ -89,22 +89,37 @@ export function CategoryTemplate({ data }) {
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-              {data.siteStudies.items.map((item) => (
-                <div
-                  key={item.src}
-                  className="aspect-[3/2] bg-surface-container overflow-hidden"
-                >
-                  <ResponsiveImage
-                    src={item.src}
-                    srcSet={item.srcSet}
-                    sizes="(min-width: 1024px) 50vw, 100vw"
-                    alt={item.alt}
-                    width={item.width}
-                    height={item.height}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
+            <div
+              className={`grid grid-cols-1 md:grid-cols-2 ${
+                data.siteStudies.columns === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-2'
+              } gap-x-6 gap-y-10`}
+            >
+              {data.siteStudies.items.map((item, index) => (
+                <figure key={item.src} className="group">
+                  <div className="aspect-[3/2] bg-surface-container overflow-hidden">
+                    <ResponsiveImage
+                      src={item.src}
+                      srcSet={item.srcSet}
+                      sizes={
+                        data.siteStudies.columns === 3
+                          ? '(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw'
+                          : '(min-width: 1024px) 50vw, 100vw'
+                      }
+                      alt={item.alt}
+                      width={item.width}
+                      height={item.height}
+                      className="w-full h-full object-cover editorial-image-hover"
+                    />
+                  </div>
+                  {item.caption && (
+                    <figcaption className="mt-4 border-t border-outline-variant pt-3 flex items-baseline gap-3 text-body-md text-on-surface-variant text-[13px] leading-[20px]">
+                      <span className="font-serif text-bronze-deep shrink-0">
+                        {String(index + 1).padStart(2, '0')}
+                      </span>
+                      <span>{item.caption}</span>
+                    </figcaption>
+                  )}
+                </figure>
               ))}
             </div>
           </div>

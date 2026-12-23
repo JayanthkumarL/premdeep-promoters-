@@ -190,7 +190,7 @@ export const projectsContent = {
     backTo: '/commercial',
     metaTitle: 'Sai Arcade | Premdeep Promoters',
     metaDescription:
-      'Boutique commercial office and retail building at No:56 Sai Arcade 4th Floor, Marathalli Outer Ring Road, Opp Intel, Beside ibis hotel, Devarabisanahalli, Bengaluru - 560103.',
+      'Commercial office spaces and retail at Sai Arcade, Marathalli Outer Ring Road, Devarabisanahalli, Bengaluru.',
     breadcrumbs: [
       { label: 'HOME', to: '/' },
       { label: 'COMMERCIAL', to: '/commercial' },
@@ -210,9 +210,9 @@ export const projectsContent = {
     lightboxLocation: 'NO:56 SAI ARCADE, MARATHALLI OUTER RING ROAD, DEVARABISANAHALLI, BENGALURU - 560103',
     // Concise editorial overview matching brief tone (marked for client review)
     overviewLead:
-      'Boutique office and retail floors composed with granite, glazing, and clear street presence.',
+      'Commercial office spaces and retail floors composed with granite, glazing, and clear street presence.',
     overviewBody:
-      'Located at No:56 Sai Arcade 4th Floor, Marathalli Outer Ring Road, Opp Intel, Beside ibis hotel, Devarabisanahalli, Bengaluru - 560103, Sai Arcade pairs a shaded granite forecourt and sheltered canopy entrance with efficient floor plates, basement parking access, and durable stone-clad circulation.',
+      'Located at No:56 Sai Arcade 4th Floor, Marathalli Outer Ring Road, Opp Intel, Beside ibis hotel, Devarabisanahalli, Bengaluru - 560103, Sai Arcade pairs street-facing retail with dedicated office spaces, a shaded granite forecourt, sheltered canopy entrance, basement parking access, and durable stone-clad circulation.',
     galleryMode: 'three-col-3-4',
     gallery: [
       {
@@ -280,6 +280,50 @@ export const projectsContent = {
           height: 1600,
         },
         caption: 'Ground-floor elevator lobby and granite corridor.',
+      },
+      {
+        id: 'sa-07',
+        number: '07',
+        image: {
+          src: '/images/office-spaces/os1.jpeg',
+          alt: 'Open office workspace with glazed meeting-room frontage.',
+          width: 1200,
+          height: 1600,
+        },
+        caption: 'Open office workspace with glazed meeting-room frontage.',
+      },
+      {
+        id: 'sa-08',
+        number: '08',
+        image: {
+          src: '/images/office-spaces/os2.jpeg',
+          alt: 'Glass-fronted office floor with shared workstations.',
+          width: 1200,
+          height: 1600,
+        },
+        caption: 'Glass-fronted office floor with shared workstations.',
+      },
+      {
+        id: 'sa-09',
+        number: '09',
+        image: {
+          src: '/images/office-spaces/os3.jpeg',
+          alt: 'Office workspace with desks and task chairs.',
+          width: 1200,
+          height: 1600,
+        },
+        caption: 'Office workspace with desks and task chairs.',
+      },
+      {
+        id: 'sa-10',
+        number: '10',
+        image: {
+          src: '/images/office-spaces/os4.jpeg',
+          alt: 'Office corridor with glazed rooms and collaborative seating.',
+          width: 1200,
+          height: 1600,
+        },
+        caption: 'Office corridor with glazed rooms and collaborative seating.',
       },
     ],
     nextProject: {
@@ -574,6 +618,63 @@ export const projectsContent = {
         alt: 'Tree-canopied internal avenue in Whitefield.',
         width: 960,
         height: 1280,
+      },
+    },
+  },
+
+  'srinivas-reddy-complex': {
+    slug: 'srinivas-reddy-complex',
+    title: 'Srinivas Reddy T Complex',
+    category: 'srinivas-reddy-complex',
+    categoryLabel: 'COMMERCIAL · HOODI',
+    backLabel: 'SRINIVAS REDDY T COMPLEX',
+    backTo: '/srinivas-reddy-complex',
+    metaTitle: 'Srinivas Reddy T Complex, Basavannanagar Road, Hoodi | Premdeep Promoters',
+    metaDescription:
+      'Srinivas Reddy T Complex is a mixed-use commercial development on Basavannanagar Road, Hoodi, Bengaluru.',
+    breadcrumbs: [
+      { label: 'HOME', to: '/' },
+      { label: 'SRINIVAS REDDY T COMPLEX', to: '/srinivas-reddy-complex' },
+      { label: 'SRINIVAS REDDY T COMPLEX, BASAVANNANAGAR ROAD, HOODI' },
+    ],
+    heroImage: {
+      src: '/images/srinivas-reddy-complex-street.jpeg',
+      alt: 'Street-facing commercial frontage of Srinivas Reddy T Complex on Basavannanagar Road, Hoodi.',
+      width: 960,
+      height: 1280,
+    },
+    facts: [
+      { label: 'TYPE', value: 'Commercial Complex' },
+      { label: 'LOCATION', value: 'Srinivas Reddy T Complex, Basavannanagar Road, Hoodi, Bengaluru' },
+      { label: 'DEVELOPER', value: 'Premdeep Promoters' },
+    ],
+    lightboxLocation: 'SRINIVAS REDDY T COMPLEX, BASAVANNANAGAR ROAD, HOODI',
+    overviewLead:
+      'An urban commercial address designed around visibility, accessibility, and efficient everyday use.',
+    overviewBody:
+      'Located on Basavannanagar Road in Hoodi, Srinivas Reddy T Complex presents a strong active frontage to the neighbourhood street. The building combines ground-level commercial visibility with structured upper-floor development and practical circulation, creating a clear, durable presence within the established urban fabric.',
+    galleryMode: 'single-centered',
+    gallery: [
+      {
+        id: 'src-01',
+        number: '01',
+        image: {
+          src: '/images/srinivas-reddy-complex-street.jpeg',
+          alt: 'Srinivas Reddy T Complex street frontage and commercial shops on Basavannanagar Road.',
+          width: 960,
+          height: 1280,
+        },
+        caption: 'Street frontage and active commercial ground floor.',
+      },
+    ],
+    nextProject: {
+      title: 'Sai Arcade',
+      to: '/projects/sai-arcade',
+      image: {
+        src: '/images/whatsapp-image-2026-12-09-at-4-52-51-pm-9310fc.jpg',
+        alt: 'Glazed corner elevation and tree-shaded forecourt of Sai Arcade.',
+        width: 1200,
+        height: 1600,
       },
     },
   },

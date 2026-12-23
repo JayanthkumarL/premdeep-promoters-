@@ -10,6 +10,8 @@ const exploreLinks = [
   { label: 'Farm Houses', to: '/farm-houses' },
   { label: 'Commercial', to: '/commercial' },
   { label: 'Layouts', to: '/layouts' },
+  { label: 'Future Development', to: '/future-development' },
+  { label: 'Srinivas Reddy T Complex', to: '/srinivas-reddy-complex' },
 ]
 
 const projectLinks = [
@@ -18,6 +20,8 @@ const projectLinks = [
   { label: 'Sathya Sai Baba Layout', to: '/projects/sathya-sai-baba-layout' },
   { label: 'Prashanthinikethana Layout', to: '/projects/prashanthinikethana-layout' },
   { label: 'Narsapura Layout', to: '/projects/narsapura-layout' },
+  { label: 'Srinivas Reddy T Complex', to: '/projects/srinivas-reddy-complex' },
+  { label: 'Future Development', to: '/future-development' },
 ]
 
 export function Footer() {

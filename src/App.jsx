@@ -35,6 +35,14 @@ export default function App() {
         <Route path="/commercial" element={<CategoryPage slug="commercial" />} />
         <Route path="/layouts" element={<CategoryPage slug="layouts" />} />
         <Route
+          path="/future-development"
+          element={<CategoryPage slug="future-development" />}
+        />
+        <Route
+          path="/srinivas-reddy-complex"
+          element={<CategoryPage slug="srinivas-reddy-complex" />}
+        />
+        <Route
           path="/projects/farm-house-development"
           element={<ProjectPage slug="farm-house-development" />}
         />
@@ -53,6 +61,10 @@ export default function App() {
         <Route
           path="/projects/narsapura-layout"
           element={<ProjectPage slug="narsapura-layout" />}
+        />
+        <Route
+          path="/projects/srinivas-reddy-complex"
+          element={<ProjectPage slug="srinivas-reddy-complex" />}
         />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

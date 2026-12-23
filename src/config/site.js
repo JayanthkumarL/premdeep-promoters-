@@ -4,12 +4,12 @@ export const siteConfig = {
   tagline: 'Quiet residential estates, commercial addresses, and layouts across Bengaluru.',
   locationLabel: 'Devarabisanahalli, Bengaluru, India',
 
-  // Client contact placeholders (replace before launch; verified by npm run check:launch)
-  phoneDisplay: '[+91 XXXXX XXXXX]',
-  phoneE164: '[+91 XXXXX XXXXX]',
-  whatsappNumber: '[+91 XXXXX XXXXX]',
-  whatsappPrefill: 'Hello, I would like to book a site visit.',
-  email: '[enquiries@premdeep.in]',
+  // Client contact details
+  phoneDisplay: '+91 89044 19174',
+  phoneE164: '+918904419174',
+  whatsappNumber: '+918904419174',
+  whatsappPrefill: 'Hello Premdeep Promoters, I would love to learn more about your projects. Could you please help me?',
+  email: 'prakashbabu@premdeeppromoters.in',
   address: 'No:56 Sai Arcade 4th Floor, Marathalli Outer Ring Road, Opp Intel, Beside ibis hotel, Devarabisanahalli, Bengaluru - 560103',
   hours: '[Mon–Sat, 10:00 AM – 6:30 PM]',
   mapEmbedLabel: 'Sai Arcade, Devarabisanahalli',

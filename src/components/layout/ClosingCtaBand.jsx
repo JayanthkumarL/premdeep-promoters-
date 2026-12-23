@@ -3,8 +3,7 @@ import { Button } from '../ui/Button'
 import { Eyebrow } from '../ui/Eyebrow'
 
 export function ClosingCtaBand() {
-  const visitHref = getWhatsAppHref(true)
-  const whatsappHref = getWhatsAppHref(false)
+  const whatsappHref = getWhatsAppHref(true)
 
   return (
     <section
@@ -26,14 +25,6 @@ export function ClosingCtaBand() {
         <div className="flex flex-col lg:flex-row items-stretch lg:items-center gap-4 mt-10">
           <Button
             variant="primary"
-            size="cta"
-            href={visitHref}
-            external={Boolean(visitHref)}
-          >
-            Book a Site Visit
-          </Button>
-          <Button
-            variant="secondary-dark"
             size="cta"
             href={whatsappHref}
             external={Boolean(whatsappHref)}
