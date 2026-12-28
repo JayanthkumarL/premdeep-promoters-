@@ -100,19 +100,19 @@ export function DevStyleSheet() {
           <div className="flex flex-wrap items-center gap-4">
             <button
               type="button"
-              className="min-h-[52px] px-7 rounded-sm bg-muted-bronze text-on-muted-bronze text-label-lg tracking-[0.12em] hover:brightness-95 transition"
+              className="min-h-[52px] px-7 rounded-md bg-muted-bronze text-on-muted-bronze text-label-lg tracking-[0.12em] hover:brightness-95 transition"
             >
               Primary CTA (52px)
             </button>
             <button
               type="button"
-              className="min-h-[52px] px-7 rounded-sm border border-on-surface text-on-surface text-label-lg tracking-[0.12em] hover:bg-surface-container-low transition"
+              className="min-h-[52px] px-7 rounded-md border border-on-surface text-on-surface text-label-lg tracking-[0.12em] hover:bg-surface-container-low transition"
             >
               Secondary Outlined
             </button>
             <button
               type="button"
-              className="min-h-[44px] px-6 rounded-sm bg-muted-bronze text-on-muted-bronze text-label-lg tracking-[0.12em]"
+              className="min-h-[44px] px-6 rounded-md bg-muted-bronze text-on-muted-bronze text-label-lg tracking-[0.12em]"
             >
               Header Enquire (44px)
             </button>
@@ -121,13 +121,13 @@ export function DevStyleSheet() {
           <div className="bg-surface-dark p-8 flex flex-wrap items-center gap-4">
             <button
               type="button"
-              className="min-h-[52px] px-7 rounded-sm bg-muted-bronze text-on-muted-bronze text-label-lg tracking-[0.12em]"
+              className="min-h-[52px] px-7 rounded-md bg-muted-bronze text-on-muted-bronze text-label-lg tracking-[0.12em]"
             >
               Dark Band Primary
             </button>
             <button
               type="button"
-              className="min-h-[52px] px-7 rounded-sm border border-on-surface-dark text-on-surface-dark text-label-lg tracking-[0.12em]"
+              className="min-h-[52px] px-7 rounded-md border border-on-surface-dark text-on-surface-dark text-label-lg tracking-[0.12em]"
             >
               Dark Band Outlined
             </button>

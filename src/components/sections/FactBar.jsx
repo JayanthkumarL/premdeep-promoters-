@@ -1,10 +1,16 @@
 export function FactBar({ facts, className = '' }) {
+  const desktopGridClass = {
+    2: 'lg:grid-cols-2',
+    3: 'lg:grid-cols-3',
+    4: 'lg:grid-cols-4',
+  }[facts.length] ?? 'lg:grid-cols-4'
+
   return (
     <section
       aria-label="Project Facts"
       className={`border-t border-b border-outline-variant bg-surface px-5 lg:px-[60px] ${className}`}
     >
-      <div className="max-w-container mx-auto grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-outline-variant">
+      <div className={`max-w-container mx-auto grid grid-cols-2 ${desktopGridClass} divide-y lg:divide-y-0 lg:divide-x divide-outline-variant`}>
         {facts.map((fact, idx) => (
           <div
             key={fact.label}

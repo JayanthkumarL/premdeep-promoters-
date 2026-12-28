@@ -35,7 +35,7 @@ export function VideoPoster({ poster }) {
     >
       <div className="max-w-container mx-auto">
         <div
-          className={`relative aspect-[16/9] max-h-[640px] w-full overflow-hidden bg-surface-dark ${
+          className={`editorial-frame relative aspect-[16/9] max-h-[640px] w-full bg-surface-dark ${
             isConfigured ? 'group cursor-pointer' : ''
           }`}
         >
@@ -97,7 +97,7 @@ export function VideoPoster({ poster }) {
             type="button"
             onClick={() => setModalOpen(false)}
             aria-label="Close video player"
-            className="absolute top-5 right-5 w-[44px] h-[44px] inline-flex items-center justify-center border border-outline-dark rounded-sm text-on-surface-dark"
+            className="absolute top-5 right-5 w-[44px] h-[44px] inline-flex items-center justify-center border border-outline-dark rounded-md text-on-surface-dark"
           >
             <CloseIcon className="w-5 h-5" />
           </button>

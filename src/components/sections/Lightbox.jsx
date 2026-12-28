@@ -154,7 +154,7 @@ export function Lightbox({
           type="button"
           onClick={onClose}
           aria-label="Close photo lightbox"
-          className="w-[44px] h-[44px] inline-flex items-center justify-center border border-outline-dark rounded-sm text-on-surface-dark hover:border-muted-bronze transition-colors"
+          className="w-[44px] h-[44px] inline-flex items-center justify-center border border-outline-dark rounded-md text-on-surface-dark hover:border-muted-bronze transition-colors"
         >
           <CloseIcon className="w-5 h-5" />
         </button>
@@ -168,7 +168,7 @@ export function Lightbox({
               type="button"
               onClick={goPrev}
               aria-label="Previous photo"
-              className="hidden lg:inline-flex w-[44px] h-[44px] shrink-0 items-center justify-center border border-outline-dark rounded-sm text-on-surface-dark hover:border-muted-bronze transition-colors"
+              className="hidden lg:inline-flex w-[44px] h-[44px] shrink-0 items-center justify-center border border-outline-dark rounded-md text-on-surface-dark hover:border-muted-bronze transition-colors"
             >
               <ArrowBackIcon className="w-5 h-5" />
             </button>
@@ -189,7 +189,7 @@ export function Lightbox({
               type="button"
               onClick={goNext}
               aria-label="Next photo"
-              className="hidden lg:inline-flex w-[44px] h-[44px] shrink-0 items-center justify-center border border-outline-dark rounded-sm text-on-surface-dark hover:border-muted-bronze transition-colors"
+              className="hidden lg:inline-flex w-[44px] h-[44px] shrink-0 items-center justify-center border border-outline-dark rounded-md text-on-surface-dark hover:border-muted-bronze transition-colors"
             >
               <ArrowForwardIcon className="w-5 h-5" />
             </button>
@@ -202,7 +202,7 @@ export function Lightbox({
               type="button"
               onClick={goPrev}
               aria-label="Previous photo"
-              className="lg:hidden w-[44px] h-[44px] inline-flex items-center justify-center border border-outline-dark rounded-sm text-on-surface-dark"
+              className="lg:hidden w-[44px] h-[44px] inline-flex items-center justify-center border border-outline-dark rounded-md text-on-surface-dark"
             >
               <ArrowBackIcon className="w-4 h-4" />
             </button>
@@ -213,7 +213,7 @@ export function Lightbox({
               type="button"
               onClick={goNext}
               aria-label="Next photo"
-              className="lg:hidden w-[44px] h-[44px] inline-flex items-center justify-center border border-outline-dark rounded-sm text-on-surface-dark"
+              className="lg:hidden w-[44px] h-[44px] inline-flex items-center justify-center border border-outline-dark rounded-md text-on-surface-dark"
             >
               <ArrowForwardIcon className="w-4 h-4" />
             </button>

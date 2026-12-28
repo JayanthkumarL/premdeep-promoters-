@@ -37,7 +37,7 @@ export function CategoryTemplate({ data }) {
           <div className="max-w-container mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <Link
               to={data.featuredProject.to}
-              className="lg:col-span-8 group block overflow-hidden bg-surface-container aspect-[3/2]"
+              className="editorial-frame lg:col-span-8 group block bg-surface-container aspect-[3/2]"
             >
               <ResponsiveImage
                 src={data.featuredProject.image.src}
@@ -96,7 +96,7 @@ export function CategoryTemplate({ data }) {
             >
               {data.siteStudies.items.map((item, index) => (
                 <figure key={item.src} className="group">
-                  <div className="aspect-[3/2] bg-surface-container overflow-hidden">
+                  <div className="editorial-frame aspect-[3/2] bg-surface-container">
                     <ResponsiveImage
                       src={item.src}
                       srcSet={item.srcSet}
@@ -133,7 +133,7 @@ export function CategoryTemplate({ data }) {
             {data.projectsGrid.map((project) => (
               <article key={project.to} className="group">
                 <Link to={project.to} className="block">
-                  <div className="aspect-[3/2] bg-surface-container overflow-hidden">
+                  <div className="editorial-frame aspect-[3/2] bg-surface-container">
                     <ResponsiveImage
                       src={project.image.src}
                       srcSet={project.image.srcSet}

@@ -534,7 +534,7 @@ export const projectsContent = {
     },
     facts: [
       { label: 'TYPE', value: 'Layout' },
-      { label: 'LOCATION', value: 'Premdeep Estates and Ficus Floora, Narsapura' },
+      { label: 'LOCATION', value: 'Ficus Floora and Premdeep Estates, Narsapura' },
       { label: 'AREA', value: siteConfig.projectAreas.narsapura },
     ],
     lightboxLocation: 'PREMDEEP ESTATES AND FICUS FLOORA, NARSAPURA',

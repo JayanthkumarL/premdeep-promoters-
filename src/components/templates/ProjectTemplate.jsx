@@ -92,7 +92,7 @@ export function ProjectTemplate({ data, LightboxComponent = null }) {
           <Link to={data.nextProject.to} className="group block">
             <Eyebrow className="mb-6">NEXT PROJECT</Eyebrow>
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
-              <div className="lg:col-span-4 aspect-[3/2] bg-surface-container overflow-hidden">
+              <div className="editorial-frame lg:col-span-4 aspect-[3/2] bg-surface-container">
                 <ResponsiveImage
                   src={data.nextProject.image.src}
                   srcSet={data.nextProject.image.srcSet}

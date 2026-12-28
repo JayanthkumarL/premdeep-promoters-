@@ -11,7 +11,6 @@ export const homeContent = {
       'Quiet architecture, natural stone, and measured planning for how Bengaluru lives and works.',
     primaryCta: 'View Our Projects',
     secondaryCta: 'Chat on WhatsApp',
-    scrollCue: 'SCROLL TO EXPLORE',
     slides: [
       {
         id: 'farmhouse',

@@ -76,9 +76,9 @@ function HeroSlideImage({ slide, isFirst, isActive }) {
 export function HeroSection() {
   const whatsappHref = getWhatsAppHref(true)
   const wrapperRef = useRef(null)
+  const backgroundMediaRef = useRef(null)
   const dimLayerRef = useRef(null)
   const textLayerRef = useRef(null)
-  const cueLayerRef = useRef(null)
   const isScrollingRevealRef = useRef(false)
 
   const [isDesktop, setIsDesktop] = useState(() =>
@@ -113,7 +113,7 @@ export function HeroSection() {
     return () => window.clearInterval(timer)
   }, [visibleSlides.length])
 
-  // Native passive scroll + requestAnimationFrame throttle (transform & opacity only)
+  // Native passive scroll + requestAnimationFrame throttle for scroll-linked hero effects
   useEffect(() => {
     if (prefersReducedMotion()) {
       isScrollingRevealRef.current = true
@@ -134,21 +134,25 @@ export function HeroSection() {
 
       isScrollingRevealRef.current = progress > 0.02
 
-      const dimOpacity = Math.min(1, progress / 0.85)
-      const textProgress = Math.min(1, Math.max(0, (progress - 0.15) / 0.65))
+      const linearTextProgress = Math.min(1, Math.max(0, (progress - 0.15) / 0.65))
+      const textProgress =
+        linearTextProgress * linearTextProgress * (3 - 2 * linearTextProgress)
       const textTranslateY = (1 - textProgress) * 24
-      const cueOpacity = Math.max(0, 1 - progress * 5)
+      const backgroundProgress = Math.min(1, Math.max(0, (progress - 0.12) / 0.68))
 
+      if (backgroundMediaRef.current) {
+        backgroundMediaRef.current.style.filter = `blur(${(backgroundProgress * 0.8).toFixed(2)}px)`
+        backgroundMediaRef.current.style.transform = `scale(${(1 + backgroundProgress * 0.012).toFixed(4)})`
+      }
       if (dimLayerRef.current) {
-        dimLayerRef.current.style.opacity = String(dimOpacity)
+        dimLayerRef.current.style.opacity = String(
+          Math.min(1, Math.max(0, (progress - 0.08) / 0.72)),
+        )
       }
       if (textLayerRef.current) {
         textLayerRef.current.style.opacity = String(textProgress)
         textLayerRef.current.style.transform = `translate3d(0, ${textTranslateY.toFixed(1)}px, 0)`
         textLayerRef.current.style.pointerEvents = textProgress > 0.35 ? 'auto' : 'none'
-      }
-      if (cueLayerRef.current) {
-        cueLayerRef.current.style.opacity = String(cueOpacity)
       }
     }
 
@@ -175,22 +179,26 @@ export function HeroSection() {
       aria-label="Hero"
       className="hero-sticky-wrap relative bg-surface-dark text-on-surface-dark"
     >
-      <div className="hero-sticky-inner sticky top-0 w-full overflow-hidden flex flex-col justify-end px-5 lg:px-[60px] pt-[calc(76px+env(safe-area-inset-top))] pb-[calc(88px+env(safe-area-inset-bottom))] lg:pb-16">
+      <div
+        className="hero-sticky-inner sticky top-0 w-full overflow-hidden flex flex-col justify-center px-5 sm:px-8 lg:px-[60px] pt-[calc(76px+env(safe-area-inset-top))] pb-[calc(88px+env(safe-area-inset-bottom))] lg:pb-16"
+      >
         {/* Slideshow Background */}
         <div className="absolute inset-0 overflow-hidden">
-          {visibleSlides.map((slide, idx) => {
-            const isActive = idx === activeIndex
-            return (
-              <div
-                key={slide.id}
-                className={`absolute inset-0 transition-opacity duration-700 ease-editorial ${
-                  isActive ? 'opacity-100' : 'opacity-0 pointer-events-none'
-                }`}
-              >
-                <HeroSlideImage slide={slide} isFirst={idx === 0} isActive={isActive} />
-              </div>
-            )
-          })}
+          <div ref={backgroundMediaRef} className="hero-background-media absolute inset-0">
+            {visibleSlides.map((slide, idx) => {
+              const isActive = idx === activeIndex
+              return (
+                <div
+                  key={slide.id}
+                  className={`absolute inset-0 transition-opacity duration-700 ease-editorial ${
+                    isActive ? 'opacity-100' : 'opacity-0 pointer-events-none'
+                  }`}
+                >
+                  <HeroSlideImage slide={slide} isFirst={idx === 0} isActive={isActive} />
+                </div>
+              )
+            })}
+          </div>
 
           {/* Light top scrim on initial load so transparent navbar stays readable */}
           <div
@@ -208,11 +216,11 @@ export function HeroSection() {
         </div>
 
         {/* Scroll-revealed Headline, Subtitle & CTAs (always in DOM for a11y & SEO) */}
-        <div className="relative z-10 max-w-container w-full mx-auto flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 lg:gap-10">
+        <div className="relative z-10 max-w-container w-full mx-auto flex flex-col items-center justify-center">
           <div
             ref={textLayerRef}
             style={{ opacity: 0, transform: 'translate3d(0, 24px, 0)', pointerEvents: 'none' }}
-            className="hero-text-layer max-w-3xl"
+            className="hero-text-layer mx-auto w-full max-w-5xl text-center"
           >
             <Eyebrow onDark className="hidden lg:block mb-5">
               {homeContent.hero.eyebrowDesktop}
@@ -221,19 +229,20 @@ export function HeroSection() {
               {homeContent.hero.eyebrowMobile}
             </Eyebrow>
 
-            <h1 className="text-display-xl text-on-surface-dark">
+            <h1 className="hero-reveal-heading text-on-surface-dark text-balance">
               {homeContent.hero.heading}
             </h1>
 
-            <p className="text-body-lg text-on-surface-dark-muted mt-4 lg:mt-6 max-w-xl">
+            <p className="text-body-lg text-on-surface-dark-muted mt-5 lg:mt-7 mx-auto max-w-2xl text-balance">
               {homeContent.hero.subtitle}
             </p>
 
-            <div className="flex flex-col lg:flex-row items-stretch lg:items-center gap-3 lg:gap-8 mt-7 lg:mt-10">
+            <div className="flex flex-col lg:flex-row items-center justify-center gap-3 lg:gap-6 mt-8 lg:mt-10">
               <Button
                 variant="primary"
-                size="cta"
+                size="mobile"
                 to="/#featured-projects"
+                className="w-auto px-6 shadow-[0_8px_24px_rgba(0,0,0,0.24)]"
               >
                 {homeContent.hero.primaryCta}
               </Button>
@@ -242,7 +251,7 @@ export function HeroSection() {
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center lg:justify-start gap-2 min-h-[44px] text-label-lg text-on-surface-dark group"
+                className="inline-flex items-center justify-center gap-2 min-h-[48px] px-3 text-label-lg text-on-surface-dark group drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]"
               >
                 <span className="editorial-underline">{homeContent.hero.secondaryCta}</span>
                 <ArrowForwardIcon className="w-4 h-4 editorial-arrow" />
@@ -250,17 +259,6 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Initial Scroll Cue (fades out once scroll begins) */}
-          <div
-            ref={cueLayerRef}
-            style={{ opacity: 1 }}
-            className="hero-scroll-cue flex flex-col items-center gap-2.5 self-center lg:self-end shrink-0"
-          >
-            <span className="w-px h-8 lg:h-10 bg-muted-bronze" aria-hidden="true" />
-            <span className="text-label-eyebrow text-on-surface-dark">
-              {homeContent.hero.scrollCue}
-            </span>
-          </div>
         </div>
       </div>
     </section>

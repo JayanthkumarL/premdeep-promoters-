@@ -52,7 +52,7 @@ export function HomePage() {
           <div className="mt-10 lg:mt-12 grid grid-cols-2 lg:grid-cols-12 gap-x-3 gap-y-5 lg:gap-x-5 lg:gap-y-6">
             {homeContent.office.gallery.map((image) => (
               <figure key={image.src} className={image.gridClass}>
-                <div className={`group overflow-hidden bg-surface-container ${image.frameClass}`}>
+                <div className={`editorial-frame group bg-surface-container ${image.frameClass}`}>
                   <ResponsiveImage
                     src={image.src}
                     alt={image.alt}
@@ -80,7 +80,7 @@ export function HomePage() {
                 <p className="text-body-md text-on-surface">{siteConfig.hours}</p>
               </div>
             </div>
-            <div className="lg:col-span-7 border border-outline-variant bg-surface">
+            <div className="editorial-frame lg:col-span-7 border border-outline-variant bg-surface">
               <div className="p-4 lg:p-5 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
                 <div className="space-y-2">
                   <p className="text-label-eyebrow text-bronze-deep">LOCATION MAP</p>

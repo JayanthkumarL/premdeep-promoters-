@@ -16,7 +16,7 @@ export function ProjectCard({
   return (
     <article className={`${colSpanClass} group`}>
       <Link to={to} className="block">
-        <div className={`overflow-hidden bg-surface-container ${imageFrameClassName}`}>
+        <div className={`editorial-frame bg-surface-container ${imageFrameClassName}`}>
           <ResponsiveImage
             src={image.src}
             srcSet={image.srcSet}

@@ -120,7 +120,7 @@ export function MobileMenu({ isOpen, onClose, returnFocusRef }) {
           type="button"
           onClick={onClose}
           aria-label="Close navigation menu"
-          className="w-[44px] h-[44px] inline-flex items-center justify-center border border-outline-dark rounded-sm text-on-surface-dark"
+          className="w-[44px] h-[44px] inline-flex items-center justify-center border border-outline-dark rounded-md text-on-surface-dark"
         >
           <CloseIcon className="w-5 h-5" />
         </button>

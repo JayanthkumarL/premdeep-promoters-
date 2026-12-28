@@ -145,7 +145,7 @@ export function Header({
           onClick={onOpenMenu}
           aria-label="Open navigation menu"
           aria-haspopup="dialog"
-          className="w-[44px] h-[44px] inline-flex items-center justify-center rounded-sm"
+          className="w-[44px] h-[44px] inline-flex items-center justify-center rounded-md"
         >
           <MenuIcon className="w-6 h-6" />
         </button>

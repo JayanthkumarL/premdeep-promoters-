@@ -10,6 +10,8 @@ export default {
     borderRadius: {
       none: '0px',
       sm: '2px',
+      md: '8px',
+      lg: '12px',
       full: '9999px',
     },
     extend: {

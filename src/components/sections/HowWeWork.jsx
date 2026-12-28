@@ -23,7 +23,7 @@ export function HowWeWork({ eyebrow, heading, steps }) {
           {steps.map((step) => (
             <article
               key={step.number}
-              className="w-[280px] shrink-0 snap-start border border-outline-variant bg-surface-container-low p-6 lg:p-7 xl:w-auto"
+              className="w-[280px] shrink-0 snap-start rounded-lg border border-outline-variant bg-surface-container-low p-6 lg:p-7 xl:w-auto"
             >
               <p className="font-serif text-headline-lg text-bronze-deep">
                 {step.number}

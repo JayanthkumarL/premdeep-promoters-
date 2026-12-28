@@ -27,7 +27,7 @@ export function Button({
   type = 'button',
   ariaLabel,
 }) {
-  const baseClasses = `inline-flex items-center justify-center gap-2 rounded-sm text-label-lg tracking-[0.12em] transition-all duration-200 ease-editorial select-none ${variantClasses[variant]} ${sizeClasses[size]} ${className}`
+  const baseClasses = `inline-flex items-center justify-center gap-2 rounded-md text-label-lg tracking-[0.12em] transition-all duration-200 ease-editorial select-none ${variantClasses[variant]} ${sizeClasses[size]} ${className}`
 
   if (to) {
     return (

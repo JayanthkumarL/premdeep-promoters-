@@ -9,7 +9,7 @@ function GalleryFigure({ item, index, aspectClass, sizes, onOpenLightbox }) {
         type="button"
         onClick={() => onOpenLightbox?.(index)}
         aria-label={`Open photo ${item.number}: ${item.caption}`}
-        className={`block w-full text-left overflow-hidden bg-surface-container ${aspectClass}`}
+        className={`editorial-frame block w-full text-left bg-surface-container ${aspectClass}`}
       >
         <ResponsiveImage
           src={item.image.src}

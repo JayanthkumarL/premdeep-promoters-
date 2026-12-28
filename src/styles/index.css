@@ -56,6 +56,31 @@
   min-height: 540px;
 }
 
+.hero-background-media {
+  transform: scale(1);
+}
+
+.hero-dim-layer {
+  background-image: linear-gradient(
+    to bottom,
+    rgba(15, 42, 34, 0.62),
+    rgba(15, 42, 34, 0.76) 48%,
+    rgba(15, 42, 34, 0.88)
+  );
+}
+
+.hero-reveal-heading {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(3.25rem, 8vw, 7.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+}
+
+.editorial-frame {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
 @media (min-width: 1024px) {
   .hero-sticky-wrap {
     min-height: 180vh;
@@ -115,6 +140,24 @@ button:hover .editorial-arrow {
   transform: translateX(6px);
 }
 
+.scroll-reveal {
+  transition:
+    opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--scroll-reveal-delay, 0ms);
+}
+
+.scroll-reveal-pending {
+  opacity: 0;
+  transform: translate3d(0, 24px, 0);
+  will-change: opacity, transform;
+}
+
+.scroll-reveal-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -135,10 +178,6 @@ button:hover .editorial-arrow {
     pointer-events: auto !important;
   }
 
-  .hero-scroll-cue {
-    display: none !important;
-  }
-
   .animate-hero-zoom,
   .hero-background-slide {
     animation: none;
@@ -146,10 +185,23 @@ button:hover .editorial-arrow {
     transform: none;
   }
 
+  .hero-background-media {
+    filter: none;
+    transition: none;
+    transform: none;
+  }
+
   .editorial-image-hover,
   .editorial-underline::after,
-  .editorial-arrow {
+  .editorial-arrow,
+  .scroll-reveal {
     transition: none !important;
+  }
+
+  .scroll-reveal-pending {
+    opacity: 1;
+    transform: none;
+    will-change: auto;
   }
 
   .group:hover .editorial-image-hover,
