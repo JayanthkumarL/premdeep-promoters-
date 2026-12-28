@@ -518,7 +518,7 @@ export const projectsContent = {
     backTo: '/layouts',
     metaTitle: 'Narsapura Layout | Premdeep Promoters',
     metaDescription:
-      'Gated layout with paved avenues, fenced parks, and site infrastructure at Premdeep Estates and Ficus Floora, Narsapura.',
+      'Gated layout with paved avenues, fenced parks, and site infrastructure at Ficus Floora and Premdeep Estates, Narsapura.',
     breadcrumbs: [
       { label: 'HOME', to: '/' },
       { label: 'LAYOUTS', to: '/layouts' },
@@ -537,9 +537,9 @@ export const projectsContent = {
       { label: 'LOCATION', value: 'Ficus Floora and Premdeep Estates, Narsapura' },
       { label: 'AREA', value: siteConfig.projectAreas.narsapura },
     ],
-    lightboxLocation: 'PREMDEEP ESTATES AND FICUS FLOORA, NARSAPURA',
+    lightboxLocation: 'FICUS FLOORA AND PREMDEEP ESTATES, NARSAPURA',
     overviewLead:
-      'A gated layout at Premdeep Estates and Ficus Floora, Narsapura, planned with paved avenues, fenced park greens, and dedicated utilities.',
+      'A gated layout at Ficus Floora and Premdeep Estates, Narsapura, planned with paved avenues, fenced park greens, and dedicated utilities.',
     overviewBody:
       'Designed as a self-contained residential layout, Narsapura Layout integrates a gated entrance, compound perimeter, underground electrical chambers, street lighting, landscaped park reserves, and a dedicated overhead water tank.',
     galleryMode: 'narsapura-2-1-2',

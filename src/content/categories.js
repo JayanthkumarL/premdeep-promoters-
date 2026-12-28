@@ -214,7 +214,7 @@ export const categoriesContent = {
         },
       },
       {
-        eyebrow: '03 · PREMDEEP ESTATES AND FICUS FLOORA, NARSAPURA',
+        eyebrow: '03 · FICUS FLOORA AND PREMDEEP ESTATES, NARSAPURA',
         title: 'Narsapura Layout',
         summary: '17-acre gated layout with paved avenues, fenced parks, and site infrastructure.',
         to: '/projects/narsapura-layout',
