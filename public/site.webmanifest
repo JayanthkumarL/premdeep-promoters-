@@ -1,0 +1,27 @@
+{
+  "name": "Premdeep Promoters",
+  "short_name": "Premdeep",
+  "description": "Premdeep Promoters develops farm houses, commercial buildings and layouts. Explore our projects and visit a site with our team.",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0F2A22",
+  "background_color": "#F6F2E9",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
